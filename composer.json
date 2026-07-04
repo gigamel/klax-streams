@@ -1,0 +1,13 @@
+{
+  "name": "klax/streams",
+  "description": "Streams based on PSR-7",
+  "autoload": {
+    "psr-4": {
+      "Klax\\Stream\\": "src/"
+    }
+  },
+  "require": {
+    "php": "^8.3",
+    "psr/http-message": "^2.0"
+  }
+}
